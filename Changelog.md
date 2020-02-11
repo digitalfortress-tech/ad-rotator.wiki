@@ -1,17 +1,21 @@
+**v2.2.1 (Feb 11th 2020)**
+- Pause Rotation on hover
+- Add `resume()` method to api
+
 **v2.1.0 (Feb 7th 2020)**
-- Add remove() method to api
+- Add `remove()` method to api
 - deprecate static config option
-- Add newTab config option to allow opening advertisements in a new tab
+- Add `newTab` config option to allow opening advertisements in a new tab
 - Add possibility to update configuration options post instantiation.
 
 **v2.0.0 (Feb 6th 2020)**
 - major refactor of api
 - enable injecting new advertisements
-- added api methods destory(), add()
+- added api methods `destroy()`, `add()`
 - rewrite sequential rotation logic
 - clean up and remove global variables
 - deprecate debug flag
-- update start() api to be the only entry point for rotation
+- update `start()` api to be the only entry point for rotation
 - update error generation mechanism
 - permit multiple isolated instances of adRotator on the same page
 
