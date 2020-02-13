@@ -1,3 +1,19 @@
+**v2.5.0 (Feb 13th 2020)**
+- Fix memory leak by removing references to non-existent DOM nodes
+- Clear scroll event efficiently by keeping a reference in the event Manager
+
+**v2.4.0 (Feb 12th 2020)**
+- Fix sticky advert
+- Move `stickyPub` into event Manager
+- Fix unintended destruction of event
+
+**v2.3.1 (Feb 12th 2020)**
+- Add event manager
+- Fix duplicate event creation
+- Cleanup events correctly on destroy
+- Update readme
+
+
 **v2.2.1 (Feb 11th 2020)**
 - Pause Rotation on hover
 - Add `resume()` method to api
