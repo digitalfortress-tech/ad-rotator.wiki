@@ -1,3 +1,11 @@
+**v2.7.1 (Feb 14th 2020)**
+- Add recipe to publish only production ready code to npm
+
+**v2.7.0 (Feb 13th 2020)**
+- Fix umd builds
+- update webpack config
+- update make recipe
+
 **v2.5.0 (Feb 13th 2020)**
 - Fix memory leak by removing references to non-existent DOM nodes
 - Clear scroll event efficiently by keeping a reference in the event Manager
