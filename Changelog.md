@@ -1,3 +1,9 @@
+**v2.8.2 (March 10th 2020)**
+- Fix browser Inclusion Path
+- Add debug flag and silent fail for initilization error
+- Update readme with licence bagde, downloads badge, maintained badge
+- Update default timer to 5s
+
 **v2.7.1 (Feb 14th 2020)**
 - Add recipe to publish only production ready code to npm
 
