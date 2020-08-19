@@ -1,3 +1,12 @@
+**v2.8.4 (Aug 20th 2020)**
+- Add fallback for sticky advertisement
+- Add help recipe
+- Fix Offset Top for sticky adverts
+- Update dependent packages
+- Fix vulnerabilities from dependencies
+- Update Keywords
+- Fix Demo
+
 **v2.8.2 (March 10th 2020)**
 - Fix browser Inclusion Path
 - Add debug flag and silent fail for initilization error
