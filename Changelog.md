@@ -1,3 +1,9 @@
+**v3.0.0 (Aug 24th 2020)**
+- Use `IntersectionObserverAPI` to rotate ads only when in view
+- Add `target` config option to truly allow distinction between desktop/mobile ads
+- Add support for mobile shape (sizing,definitions)
+- Reset offsetTop for sticky adverts
+
 **v2.8.4 (Aug 20th 2020)**
 - Add fallback for sticky advertisement
 - Add help recipe
