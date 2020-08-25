@@ -1,3 +1,8 @@
+**v3.1.0 (Aug 25th 2020)**
+- Added the possibility to provide a custom callback `cb` config parameter that should be executed at each rotation
+- deprecate and remove force-pause config param
+- update README.md 
+
 **v3.0.0 (Aug 24th 2020)**
 - Use `IntersectionObserverAPI` to rotate ads only when in view
 - Add `target` config option to truly allow distinction between desktop/mobile ads
