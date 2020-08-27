@@ -1,3 +1,7 @@
+**v3.2.0 (Aug 27th 2020)**
+- Fix code examples in readme
+- Add new bootstrap demo scaffold
+
 **v3.1.0 (Aug 25th 2020)**
 - Added the possibility to provide a custom callback `cb` config parameter that should be executed at each rotation
 - deprecate and remove force-pause config param
