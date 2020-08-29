@@ -1,3 +1,11 @@
+**v3.3.0 (Aug 29th 2020)**
+- add and configure sidebar adverts for bootstrap demo
+- bugfix: fix calculation of distance to top for sticky ads
+- Add class stickyElx to stickyAds to allow fine-tuning
+- add mobile adverts for bootstrap demo
+- add transition effect for sticky ad
+- Use clientWidth of root Element for mobile targets
+
 **v3.2.0 (Aug 27th 2020)**
 - Fix code examples in readme
 - Add new bootstrap demo scaffold
