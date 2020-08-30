@@ -1,3 +1,9 @@
+**v3.4.0 (Aug 31st 2020)**
+- Add `onClick` event handler for each Ad unit
+- Add possibility to provide a `onHover` callback
+- Use `mouseenter`/`mouseleave` en lieu of `mouseover`/`mouseout`
+- Refactor `stickyPub` to `stickEl`, add validation
+
 **v3.3.0 (Aug 29th 2020)**
 - add and configure sidebar adverts for bootstrap demo
 - bugfix: fix calculation of distance to top for sticky ads
