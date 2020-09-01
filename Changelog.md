@@ -1,3 +1,13 @@
+**v3.5.0 (Sept 1st 2020)**
+- Add mobile, sidebar code snippets to bootstrap demo
+- Optimize sticky event handler
+- Add,config live examples, syntax-highlighter, 2 steps for bootstrap demo
+- add scaffold for live examples page
+- Update bootstrap demo homepage
+- update sidebar demo
+- Ad noMobile param to stickyAds
+- make `stickyEl` fn standalone
+
 **v3.4.0 (Aug 31st 2020)**
 - Add `onClick` event handler for each Ad unit
 - Add possibility to provide a `onHover` callback
