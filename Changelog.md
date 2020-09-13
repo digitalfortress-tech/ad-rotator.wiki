@@ -1,3 +1,6 @@
+**v3.6.0 (Sept 13th 2020)**
+- Fix cleaning up of scroll refs
+
 **v3.5.0 (Sept 1st 2020)**
 - Add mobile, sidebar code snippets to bootstrap demo
 - Optimize sticky event handler
