@@ -1,0 +1,1 @@
+Copyright © Adrotator.js 2020
