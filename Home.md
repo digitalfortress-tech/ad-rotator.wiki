@@ -1,4 +1,4 @@
-Welcome to the adRotator wiki!
+## Welcome to the adRotator wiki!
 
 ---
 
