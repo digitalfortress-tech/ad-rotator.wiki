@@ -1,3 +1,11 @@
+**v3.7.0 (Sept 18th 2020)**
+- Add analytics to bootstrap demo
+- Update `Readme.md` to include info about new bootstrap demo
+- dynamically load dev/cdn version of the library (bootstrap demo)
+- Add `Readme.md` for bootstrap demo
+- Update bootstrap demo, menu, readme
+- Remove unrequired checks, optimize sticky removal
+
 **v3.6.0 (Sept 13th 2020)**
 - Fix cleaning up of scroll refs
 
