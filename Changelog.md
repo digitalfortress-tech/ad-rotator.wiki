@@ -1,3 +1,8 @@
+**v3.8.0 (Sept 21st 2020)**
+- Add preloading of Images to allow smoother transitions
+- Update eslint config to support promises/async-await
+- Update npm dev dependencies, support async await
+
 **v3.7.0 (Sept 18th 2020)**
 - Add analytics to bootstrap demo
 - Update `Readme.md` to include info about new bootstrap demo
