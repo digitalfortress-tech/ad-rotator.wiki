@@ -1,3 +1,7 @@
+**v3.9.0 (Mar 23rd 2021)**
+- docs: minor version bump, update readme
+- feat: Add `prettier`, update dependencies, use `webpack 5`
+
 **v3.8.0 (Sept 21st 2020)**
 - Add preloading of Images to allow smoother transitions
 - Update eslint config to support promises/async-await
