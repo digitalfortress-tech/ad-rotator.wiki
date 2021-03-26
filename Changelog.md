@@ -1,3 +1,17 @@
+**v4.0.0 (Mar 26th 2021)**
+- chore: move repo to digitalFortress, major version bump
+- chore: Add deploy script
+- feat: export stickyEl fn as a standalone one
+- feat: refactor to named functions, update doc, deps
+- chore: setup Cypress for Travis CI
+- test: disable video generation in Cypress
+- test: add e2e test for sticky advert
+- test: add cypress test to verify rotation and hover
+- test: setup Cypress e2e tests
+- test: verify custom config props are set correctly
+- chore: setup jest tests
+- chore: refactor everything into typescript
+
 **v3.9.0 (Mar 23rd 2021)**
 - docs: minor version bump, update readme
 - feat: Add `prettier`, update dependencies, use `webpack 5`
