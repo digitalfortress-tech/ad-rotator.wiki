@@ -1,3 +1,12 @@
+**v4.1.0 (April 1st 2021)**
+- test: fix unit, e2e tests post timer update
+- chore: refactor reusable functions into helpers
+- feat: update preload time to 1s
+- feat: set minimum rotator time to 2s
+- docs: update config options to tabular format
+- chore: make deploy script verbose
+- chore: fix publish recipe
+
 **v4.0.0 (Mar 26th 2021)**
 - chore: move repo to digitalFortress, major version bump
 - chore: Add deploy script
