@@ -1,3 +1,14 @@
+**v4.2.0 (Aug 22nd 2021)**
+- 🐛 bugfix: fix remove api call
+- ♻️ chore: refactor devices, onclick handler
+- 🗑️ chore: deprecate the debug config option
+- ♻️ chore: minor refactoring, remove unrequired try-catch blocks
+- 🏷️ chore: generate and link types
+- 📝 use bundlephobia size bagde
+- chore: update version patch
+- docs: update demo link
+- docs: fix import statement 
+
 **v4.1.0 (April 1st 2021)**
 - test: fix unit, e2e tests post timer update
 - chore: refactor reusable functions into helpers
