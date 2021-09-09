@@ -1,3 +1,8 @@
+**v4.3.0 (Sept 10th 2021)**
+- Fix e2e test for stickiness
+- Fix calculation of sticky adverts
+- chore: fix browser field in `package.json`
+
 **v4.2.0 (Aug 22nd 2021)**
 - 🐛 bugfix: fix remove api call
 - ♻️ chore: refactor devices, onclick handler
