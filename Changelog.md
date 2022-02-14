@@ -1,4 +1,4 @@
-**v4.3.0 (Feb 14th 2022)**
+**v4.4.0 (Feb 14th 2022)**
 - 📝 docs: Update readme
 - ⬆️✅ Update dependencies
 - Update bait element classlist to allow custom stlying
