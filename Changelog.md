@@ -1,3 +1,20 @@
+**v4.3.0 (Feb 14th 2022)**
+- 📝 docs: Update readme
+- ⬆️✅ Update dependencies
+- Update bait element classlist to allow custom stlying
+- 🔥⚡️🗑️ Decprecate unused types, remove unrequired debug msgs, update docs
+- Remove unrequired fallback for Brave browser
+- Setup codeql analysis
+- ✅🔥📝 update demo, fix cypress tests, update doc
+- ⚡️ Clear Source element and append html more efficiently
+- ⚡️🔥✨ add fallbackMode as a boolean, updates types to exclude null
+- 🔥 Remove unrequired style
+- ✨⚡️ feat: Detect adblocker only when fallback mode is enabled
+- Fix (temp) fallback mode for brave browser
+- Add test for Brave browser
+- ✨ feat: Add mode config to allow fallback with adblock
+- Fix demo examples, refactor selectors
+
 **v4.3.0 (Sept 10th 2021)**
 - Fix e2e test for stickiness
 - Fix calculation of sticky adverts
