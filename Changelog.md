@@ -1,3 +1,14 @@
+**v5.0.0 (Feb 22nd 2022) (2022022 -> palindrome + ambigram) **
+- 📝✅ chore: Add weights example to demo, add desktop test
+- 📝 docs: cite info for weight param
+- ✅ test: verify rotation with weights
+- 🗑️🔥 chore: cleanup, refactor random number generation
+- ✨⚡️🚧 feat: Add weight parameter
+- 🔥💥📝✅ feat: deprecate height/width config params
+- 📝💬🎨 docs: Update demo pages post deprecation of shape param
+- 📝 docs: remove refs to shape config param
+- 🔥✨⚡️🎨♻️💥 Deprecate shape config option, update dependencies, make images responsive
+
 **v4.4.0 (Feb 14th 2022)**
 - 📝 docs: Update readme
 - ⬆️✅ Update dependencies
