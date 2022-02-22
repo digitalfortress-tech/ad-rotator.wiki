@@ -1,4 +1,4 @@
-**v5.0.0 (Feb 22nd 2022) (2022022 -> palindrome + ambigram) **
+**v5.0.0 (Feb 22nd 2022) (2022022 -> palindrome + ambigram)**
 - 📝✅ chore: Add weights example to demo, add desktop test
 - 📝 docs: cite info for weight param
 - ✅ test: verify rotation with weights
