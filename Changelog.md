@@ -1,4 +1,4 @@
-**v5.5.0 (April 30th 2022)
+**v5.5.0 (April 30th 2022)**
 - 💫🩹 feat: update demo links, fix script loading order
 - 💥🧾 feat: Split js and css assets, update doc
 - 📝 docs: Add donate via paypal shield
