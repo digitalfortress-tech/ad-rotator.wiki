@@ -1,3 +1,8 @@
+**v5.5.0 (April 30th 2022)
+- 💫🩹 feat: update demo links, fix script loading order
+- 💥🧾 feat: Split js and css assets, update doc
+- 📝 docs: Add donate via paypal shield
+
 **v5.0.0 (Feb 22nd 2022) (2022022 -> palindrome + ambigram)**
 - 📝✅ chore: Add weights example to demo, add desktop test
 - 📝 docs: cite info for weight param
