@@ -1,3 +1,12 @@
+**v5.6.0 (June 2nd 2022)**
+- ✨ chore: Add a pull-request template 
+- 🔰 chore: Add security policy 
+- ✨🔧 chore: Add, configure issue-template 
+- 💵💰🪙 chore: Allow yourself to be funded 
+- ✨ feat: Add title prop to adunits to improve accessibility 
+- 🔥🗑️ Deprecate objectFit config option 
+- 📑 docs: Fix size details, rephrase sentences
+
 **v5.5.0 (April 30th 2022)**
 - 💫🩹 feat: update demo links, fix script loading order
 - 💥🧾 feat: Split js and css assets, update doc
