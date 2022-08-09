@@ -1,3 +1,13 @@
+**v5.7.0 (Aug 9th 2022)**
+- ✨🧲 feat: allow fixed/sticky positioning in config 
+- ✅♿️ test: setup accessibility tests 
+- 📝 docs: finalise playground page, sitemap and other minor details 
+- 📝✨ docs: Add api, styles and references pages 
+- ✨📝 docs: finalise the install, usage, config pages 
+- ✨📝💬 docs: revamp official documentation 
+- ⬆️ Upgrade Cypress to v10, tsconfig 
+- ⬆️ chore: upgrade jest, deps
+
 **v5.6.0 (June 2nd 2022)**
 - ✨ chore: Add a pull-request template 
 - 🔰 chore: Add security policy 
