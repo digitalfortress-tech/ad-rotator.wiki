@@ -1,3 +1,19 @@
+**v5.8.0 (08 Oct 2023)**
+
+- 🧪 chore: block flaky tests in CI mode
+- 🏷️ chore: fix typings for esm exports, update related doc
+- 🔧📝 chore: lint before production build
+- 🔨 chore: remove webpack, update deps, move to pnmp
+- ✅ test: fix e2e tests
+- ♻️ chore: refactor umd and es6 examples
+- ✅ test: fix tests post vite migration
+- 💥✨ feat: update exported named fn #breaking
+- ⚡️💥 chore: install and configure vite
+- 📈 docs: add reference to total downloads
+- 👷 chore: replace travisCI with CircleCI
+- 📝 docs: fix sticky Ad usage example
+
+
 **v5.7.0 (Aug 9th 2022)**
 - ✨🧲 feat: allow fixed/sticky positioning in config 
 - ✅♿️ test: setup accessibility tests 
