@@ -1,3 +1,10 @@
+**v5.8.1 (15 avril 2024)**
+- 📝 docs: update info on initialising ad-rotator 
+- 💸 Update funding info 
+- 💚 ci: remove circle CI 
+- 💚 ci: move to github actions 
+- 🔨 chore: mark package as sideeffect free
+
 **v5.8.0 (08 Oct 2023)**
 
 - 🧪 chore: block flaky tests in CI mode
